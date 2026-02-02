@@ -16,3 +16,7 @@
 
 sysinfo.txt
 .DS_Store
+
+BehaviorData/
+*[Dd]ata/
+*[Dd]ata*/
