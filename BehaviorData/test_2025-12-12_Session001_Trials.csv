@@ -1,0 +1,60 @@
+# Spatial Choice Task Data
+# Animal ID: test
+# Date: 2025-12-12
+# Session: 1
+# Start Time: 2025-12-12 15:30:52
+#
+# Parameters:
+# White on Left Probability: 0.50
+# Start Zone Delay: 0.10s
+# Required Facing: 90.0°
+# Facing Tolerance: 60.0°
+# Inter-Trial Interval: 1.00s
+# Reward Duration: 250ms
+#
+# Zone Definitions:
+# Start Zone: X[-2.50,2.50] Z[-6.00,0.50]
+# Left Report: X[-6.00,-2.20] Z[2.20,6.00]
+# Right Report: X[2.20,6.00] Z[2.20,6.00]
+#
+TrialNumber,Timestamp,WhiteOnLeft,ChoseLeft,Correct,ReactionTime
+3,2025-12-12 15:31:36.700,True,True,True,0.0
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:31:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:32:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:33:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:34:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:35:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:36:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:37:52
+# Trials: 1, Correct: 1, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 0, Left Bias: 100.0%
+4,2025-12-12 15:38:26.949,False,False,True,0.0
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:38:52
+# Trials: 2, Correct: 2, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 1, Left Bias: 50.0%
+#
+# Session Summary:
+# Save Time: 2025-12-12 15:39:33
+# Trials: 2, Correct: 2, Incorrect: 0, Accuracy: 100.0%, Left: 1, Right: 1, Left Bias: 50.0%
+#
+# End Time: 2025-12-12 15:39:33

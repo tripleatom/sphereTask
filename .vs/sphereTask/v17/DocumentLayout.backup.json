@@ -1,0 +1,169 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cl\\SphereTask\\sphereTask\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|d:\\cl\\spheretask\\spheretask\\assets\\spherecontroller\\shaders\\driftinggrating.shader||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\spherecontroller\\shaders\\driftinggrating.shader||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|D:\\cl\\SphereTask\\sphereTask\\assets\\scripts\\taskvisualstimuluscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\taskvisualstimuluscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|d:\\cl\\spheretask\\spheretask\\assets\\spherestabilizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\spherestabilizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|d:\\cl\\spheretask\\spheretask\\assets\\spheresetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\spheresetup.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|d:\\cl\\spheretask\\spheretask\\assets\\scripts\\trialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\trialmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|D:\\cl\\SphereTask\\sphereTask\\assets\\scripts\\sessiondatalogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sessiondatalogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|D:\\cl\\SphereTask\\sphereTask\\assets\\scripts\\sessiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\sessiondata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|D:\\cl\\SphereTask\\sphereTask\\assets\\scripts\\discriminationtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\discriminationtask.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|D:\\cl\\SphereTask\\sphereTask\\assets\\scripts\\spatialchoicetaskgui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5A222C22-624E-748E-42F1-122D7593A6B5}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\spatialchoicetaskgui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DriftingGrating.shader",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\SphereController\\shaders\\DriftingGrating.shader",
+              "RelativeDocumentMoniker": "Assets\\SphereController\\shaders\\DriftingGrating.shader",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\SphereController\\shaders\\DriftingGrating.shader",
+              "RelativeToolTip": "Assets\\SphereController\\shaders\\DriftingGrating.shader",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAnwIUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.002777|",
+              "WhenOpened": "2026-01-09T23:01:52.025Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "sphereStabilizer.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\sphereStabilizer.cs",
+              "RelativeDocumentMoniker": "Assets\\sphereStabilizer.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\sphereStabilizer.cs",
+              "RelativeToolTip": "Assets\\sphereStabilizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:38:54.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SphereSetup.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\SphereSetup.cs",
+              "RelativeDocumentMoniker": "Assets\\SphereSetup.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\SphereSetup.cs",
+              "RelativeToolTip": "Assets\\SphereSetup.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-09T22:34:10.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TrialManager.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\TrialManager.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\TrialManager.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\TrialManager.cs",
+              "RelativeToolTip": "Assets\\scripts\\TrialManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:19:40.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SessionData.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SessionData.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\SessionData.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SessionData.cs",
+              "RelativeToolTip": "Assets\\scripts\\SessionData.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAIkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T22:41:39.083Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SpatialChoiceTaskGui.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SpatialChoiceTaskGui.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\SpatialChoiceTaskGui.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SpatialChoiceTaskGui.cs",
+              "RelativeToolTip": "Assets\\scripts\\SpatialChoiceTaskGui.cs",
+              "ViewState": "AgIAAHgDAAAAAAAAAAAYwJMDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-07T23:32:01.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskVisualStimulusController.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\TaskVisualStimulusController.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\TaskVisualStimulusController.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\TaskVisualStimulusController.cs",
+              "RelativeToolTip": "Assets\\scripts\\TaskVisualStimulusController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T17:46:14.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DiscriminationTask.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\DiscriminationTask.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\DiscriminationTask.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\DiscriminationTask.cs",
+              "RelativeToolTip": "Assets\\scripts\\DiscriminationTask.cs",
+              "ViewState": "AgIAADEBAAAAAAAAAAAQwD8BAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:50:21.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SessionDataLogger.cs",
+              "DocumentMoniker": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SessionDataLogger.cs",
+              "RelativeDocumentMoniker": "Assets\\scripts\\SessionDataLogger.cs",
+              "ToolTip": "D:\\cl\\SphereTask\\sphereTask\\Assets\\scripts\\SessionDataLogger.cs",
+              "RelativeToolTip": "Assets\\scripts\\SessionDataLogger.cs",
+              "ViewState": "AgIAAOEAAAAAAAAAAAAUwNIBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T22:46:56.761Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

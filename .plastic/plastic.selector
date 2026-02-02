@@ -1,0 +1,4 @@
+repository "sphereTask/sphereTask@1375518123284@cloud"
+  path "/"
+    br "/main"
+    co "/main"
